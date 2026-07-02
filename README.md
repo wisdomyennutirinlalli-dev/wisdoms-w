@@ -1,0 +1,2 @@
+# wisdoms-w
+steinium wisdom
